@@ -1,17 +1,17 @@
-[Home](Home.md)
+[Home](Home)
 
 Using the script
-* [How it works](script/how-it-works.md)
-* [Library scanning](script/library-scanning.md)
-* [Environment variables](script/environment-variables.md)
-* [Troubleshooting](script/troubleshooting.md)
+* [How it works](how-it-works)
+* [Library scanning](library-scanning)
+* [Environment variables](environment-variables)
+* [Troubleshooting](troubleshooting)
 
 The game database
-* [The game database](database/overview.md)
-* [Game file reference](database/game-file-reference.md)
-* [Contributing a game](database/contributing.md)
-* [The profile editor](database/profile-editor.md)
+* [The game database](database-overview)
+* [Game file reference](game-file-reference)
+* [Contributing a game](contributing)
+* [The profile editor](profile-editor)
 
 Tutorials
-* [Your first install](tutorials/first-install.md)
-* [Add a game](tutorials/add-a-game.md)
+* [Your first install](first-install)
+* [Add a game](add-a-game)

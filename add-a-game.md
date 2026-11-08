@@ -2,11 +2,11 @@
 
 This tutorial adds a game to the database. You'll write its entry in the profile editor, test it with the script, and send it in.
 
-You need a clone of this repository, `python3`, `jq`, `curl`, the Python `jsonschema` package and `fzf` (for the profile browser), and the game installed through Steam or Heroic. If you haven't run the script yet, do [Your first install](first-install.md) first so you know what a profile is for.
+You need a clone of this repository, `python3`, `jq`, `curl`, the Python `jsonschema` package and `fzf` (for the profile browser), and the game installed through Steam or Heroic. If you haven't run the script yet, do [Your first install](first-install) first so you know what a profile is for.
 
 ## 1. Check the game isn't there
 
-Open the script and go to Tools, then Browse game profiles, and search for the game. The browser hides games nobody has checked yet, so press Ctrl-T to include them. The editor's sidebar lists every game file. If an entry exists but is wrong, open it from the sidebar instead of pressing **+ Add game**. [The game database](../database/overview.md) explains how entries are stored.
+Open the script and go to Tools, then Browse game profiles, and search for the game. The browser hides games nobody has checked yet, so press Ctrl-T to include them. The editor's sidebar lists every game file. If an entry exists but is wrong, open it from the sidebar instead of pressing **+ Add game**. [The game database](database-overview) explains how entries are stored.
 
 ## 2. Start the editor
 
@@ -26,7 +26,7 @@ Press **+ Add game** and pick the game from the ones installed in Steam or Heroi
 * Stores: the Steam or GOG ID. Check each ID against the store's own page, because the script finds your game in the database by that ID.
 * DSOAL settings: install options such as `alsoft.ini` values and recommended tweaks. Most games need nothing here.
 
-The editor lists problems on the right as you go. The [game file reference](../database/game-file-reference.md) explains every field.
+The editor lists problems on the right as you go. The [game file reference](game-file-reference) explains every field.
 
 ## 4. Find the game's settings
 
@@ -66,4 +66,4 @@ Back in the editor, click **Not verified** on each setting you confirmed in the 
 
 ## 8. Send it in
 
-Press **Submit...** in the game's header. The editor checks the entry against the schema and lists anything that looks personal, such as your home folder or user name, and you tick each one that's fine to share. With the GitHub CLI installed and logged in, it opens a pull request against `dev` for you. Without it, it opens GitHub's new-file page with the entry filled in. [Contributing a game](../database/contributing.md) lists what reviewers look for.
+Press **Submit...** in the game's header. The editor checks the entry against the schema and lists anything that looks personal, such as your home folder or user name, and you tick each one that's fine to share. With the GitHub CLI installed and logged in, it opens a pull request against `dev` for you. Without it, it opens GitHub's new-file page with the entry filled in. [Contributing a game](contributing) lists what reviewers look for.

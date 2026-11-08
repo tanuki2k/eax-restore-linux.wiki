@@ -4,7 +4,7 @@ Pull requests that add or correct a game are welcome. Each game is one file name
 
 ## Where a game file lives
 
-Which folder a file is in says how far along it is. The [database overview](overview.md#where-a-game-file-lives) lists the three folders. A new game starts in `data/games/untested/`.
+Which folder a file is in says how far along it is. The [database overview](database-overview#where-a-game-file-lives) lists the three folders. A new game starts in `data/games/untested/`.
 
 To promote a game, `git mv` its file to the next folder and run `tools/format-game-database.sh`. That also updates the file's `"$schema"` line for the new location. Move a game to `tested/` only after you've checked it on a real install.
 
@@ -45,7 +45,7 @@ To see how your entry reads to a player, rebuild and run `tools/browse-game-data
 
 ## A game file
 
-Here is a trimmed example. `data/games/tested/` has plenty more, and the [game file reference](game-file-reference.md) explains every field.
+Here is a trimmed example. `data/games/tested/` has plenty more, and the [game file reference](game-file-reference) explains every field.
 
 ```json
 {

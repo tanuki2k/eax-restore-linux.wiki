@@ -6,7 +6,7 @@ An install has four phases. The first three only ask questions and look around. 
 
 ## Phase 1: Game
 
-The script starts by finding the game. It can scan your Steam and Heroic libraries and show the games it recognises, or you can browse to the game's folder or type the path. Scanning is the easier route, because the script already knows the game, its store IDs and its Wine prefix. A game that isn't on the list still works. [Library scanning and the game database](library-scanning.md) covers both cases.
+The script starts by finding the game. It can scan your Steam and Heroic libraries and show the games it recognises, or you can browse to the game's folder or type the path. Scanning is the easier route, because the script already knows the game, its store IDs and its Wine prefix. A game that isn't on the list still works. [Library scanning and the game database](library-scanning) covers both cases.
 
 Next it works out how the game is launched, so it can find the right Wine prefix. For Steam it looks up the AppID and checks it with protontricks. For Heroic it finds the game's prefix and makes sure it has been set up, meaning the game has been launched at least once. If it hasn't, the script says so and waits while you start the game and close it again. Steam and Heroic aren't the only options: a retail copy running in a prefix you made yourself works too, and the script asks you for the path.
 
@@ -50,7 +50,7 @@ The main menu has a Tools submenu for after the install.
 
 **Game settings** turns a game's settings on or off again, like the EAX options in its own config files and any optional settings. **Speaker configuration** changes the speaker setup, along with any of the game's own settings that depend on it, like BioShock's speaker mode. Both work on games this script has installed to, and uninstall still restores the original values.
 
-**DSOAL logging** turns DSOAL's own log on or off for a game, so you don't edit launch options by hand. It's mainly for bug reports. See [Troubleshooting](troubleshooting.md#dsoal-logging).
+**DSOAL logging** turns DSOAL's own log on or off for a game, so you don't edit launch options by hand. It's mainly for bug reports. See [Troubleshooting](troubleshooting#dsoal-logging).
 
 **VC++ install** installs the VC++ runtime into a game's prefix without a full install, which helps if you skipped it the first time.
 
@@ -74,4 +74,4 @@ The main menu has a Tools submenu for after the install.
 
 ## Safety
 
-The script won't run as root or from Steam's Gaming Mode, and it doesn't modify SteamOS's read-only filesystem. At start-up it checks for a newer version of itself and offers to download it, checking the download against the release's `.sha256` (set `EAX_RESTORE_SKIP_UPDATE_CHECK=1` to skip that). Every run is logged, and [Troubleshooting](troubleshooting.md) says where to find the log.
+The script won't run as root or from Steam's Gaming Mode, and it doesn't modify SteamOS's read-only filesystem. At start-up it checks for a newer version of itself and offers to download it, checking the download against the release's `.sha256` (set `EAX_RESTORE_SKIP_UPDATE_CHECK=1` to skip that). Every run is logged, and [Troubleshooting](troubleshooting) says where to find the log.
