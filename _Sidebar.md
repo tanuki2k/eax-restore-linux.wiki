@@ -15,3 +15,6 @@ The game database
 Tutorials
 * [Your first install](first-install)
 * [Add a game](add-a-game)
+
+The project
+* [Roadmap](roadmap)
